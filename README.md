@@ -23,7 +23,8 @@ Większość gier na platformie celuje w psychologiczne bariery cenowe. Zauważa
 Rynek gier na Steamie przeszedł dynamiczną transformację w ubiegłej dekadzie, notując gigantyczne wzrosty liczby premier, a także okresowe korekty rynkowe.
 
 ### 3. Cena a jakość
-Łatwo zauwazyć, że na wykresie nie ma funkcji liniowej wznoszącej się co samo w sobie mówim, że w parze z ceną nie musi iść zadowolenie z produkcji.
+Analiza wykazuje brak prostej zależności liniowej między ceną produktu a poziomem zadowolenia graczy. Fakt, że wyższa cena nie przekłada się automatycznie na wyższe oceny, jest kluczowym wnioskiem.
+
 ---
 
 **Autor:** [igorl1411](https://github.com/igorl1411)  
